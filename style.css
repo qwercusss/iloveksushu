@@ -1,0 +1,437 @@
+img {
+    max-width: 100%;
+    height: auto;
+}
+body {
+    margin: 0;
+    font-family: "Oswald", sans-serif;
+}
+.header {
+    background-image: url("header.jpg");
+    height: 69px;
+    background-size: cover;
+}
+.header-text {
+    width: 300px;
+    font-size: 23px;
+    font-weight: 700;
+    font-style: italic;
+    color: rgb(0, 0, 0);
+    text-align: right;
+    float: right;
+    letter-spacing: 3px;
+    border-left: 5px solid transparent; 
+    background-image: linear-gradient(to right, rgba(255, 131, 249, 0.5), rgba(255, 255, 255, 0)); 
+    background-clip: padding-box;
+    
+}
+.header-text span {
+    color: rgb(179, 0, 155);
+}
+.nav-cont {
+    display: flex;
+}
+.navigation {
+    height: 420px;
+}
+.nav-head {
+    font-size: 50px;
+    font-weight: 700;
+    text-align: center;
+    color: rgb(34, 34, 34);
+}
+.nav-head span {
+    color: rgb(41, 94, 31);
+}
+.nav {
+    margin-left: 20px;
+    width: 50%;
+    color: rgb(34, 34, 34);
+}
+.nav-text span{
+    color: rgb(255, 172, 230);
+}
+.s {
+    margin-top: 10px;
+    margin: 15px 0;
+    transition: transform 0.2s ease;
+}
+.ss {
+    font-size: 20px;
+    font-weight: 500;
+    text-decoration: none;
+    color: black;
+    transition: color 0.3s linear;
+}
+.ss:hover:hover {
+    color: darkgreen;
+}
+.s:hover {
+    transform: translateX(10px);
+}
+.feb {
+    background-image: url("feb.jpg");
+    background-size: cover;
+    height: 100vh;
+}
+.container {
+    width: 55%;
+}
+.feb-title {
+    font-size: 40px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-align: center;
+    margin-bottom: 20px;
+    padding-top: 20px;
+    font-family: "Open Sans", sans-serif;
+    color: rgb(34, 34, 34);
+}
+.feb-text {
+    font-size: 18px;
+    font-weight: 400;
+    color: rgb(75, 75, 75);
+    text-align: left;
+    font-family: "Open Sans", sans-serif;
+    padding-left: 15px;
+}
+.cont {
+    display: flex;
+}
+.ky {
+    width: 50%;
+    text-align: center;
+    margin-bottom: 15px;
+}
+.name {
+    font-size: 40px;
+    font-weight: 800;
+    color: rgb(255, 135, 225);
+    margin-bottom: 10px;
+    background-color: rgb(255, 255, 255);
+}
+.image {
+    -webkit-box-shadow: 23px 24px 26px -2px rgba(34, 60, 80, 0.2);
+    -moz-box-shadow: 23px 24px 26px -2px rgba(34, 60, 80, 0.2);
+    box-shadow: 23px 24px 26px -2px rgba(34, 60, 80, 0.2);
+    outline: 2px solid rgb(255, 135, 225); /* розовая обводка снаружи */
+    outline-offset: 3px;
+    height: 250px;
+    width: 250px;
+}
+.little {
+    display: flex; 
+    padding-left: 15px;
+}
+.ky-text {
+    margin-left: 30px;
+    font-size: 20px;
+    font-family: "Open Sans", sans-serif;
+    text-align: right;
+    color: rgb(68, 68, 68);
+    padding-right: 5px;
+    font-weight: 500;
+}
+.ky-text span {
+    color: rgb(255, 135, 225);
+}
+.onas {
+    text-align: center;
+    font-size: 50px;
+    color: rgb(68, 68, 68);
+    font-weight: 600;
+}
+.line {
+    width: 70%;
+    height: 5px;
+    border-bottom: 2px solid rgb(255, 135, 225);
+    margin-left: 200px;
+}
+.cont-1 {
+    display: flex;
+    margin: 15px 20px;
+}
+.txt-1 {
+    font-size: 20px;
+    width: 70%;
+    font-family: "Open Sans", sans-serif;
+    font-weight: 500;
+    color: rgb(68, 68, 68);
+}
+.txt-1 span {
+    color: rgb(255, 135, 225);
+}
+.img-1 {
+    padding: 10px 30px;
+}
+.imh {
+    outline: 2px solid rgb(255, 135, 225); /* розовая обводка снаружи */
+    outline-offset: 3px;
+    height: 300px;
+    width: 250px;
+    -webkit-box-shadow: 23px 24px 26px -2px rgba(7, 11, 14, 0.2);
+    -moz-box-shadow: 23px 24px 26px -2px rgba(7, 11, 14, 0.2);
+    box-shadow: 23px 24px 26px -2px rgba(7, 11, 14, 0.2);
+}
+.photo {
+    background-image: url("photo-phon.png");
+    background-size: cover;
+    height: 2200px;
+    margin-top: 20px;
+}
+.photo-title {
+    font-size: 40px;
+    text-align: center;
+    color: rgb(70, 70, 70);
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+.line1 {
+    margin-bottom: 50px;
+}
+.photic {
+    width: 300px;
+    height: 300px;
+    margin-left: 90px;
+    transition: transform 0.3s ease;
+}
+.photic:hover {
+    transform: scale(1.1);
+}
+.photic:active {
+    transform: scale(1.1);
+}
+.ilv-txt {
+    font-size: 25px;
+    font-weight: 600;
+    color: rgb(34, 34, 34);
+}
+.ilv {
+    margin: 10px 20px;
+}
+
+
+
+
+
+
+/* ========== АДАПТАЦИЯ ПОД ПЛАНШЕТЫ (ДО 1000px) ========== */
+@media (max-width: 1000px) {
+    .container {
+        width: 80%;
+    }
+
+    .feb-title {
+        font-size: 35px;
+    }
+
+    /* Блок "О нас" (Ярик и Ксюша) */
+    .little {
+        flex-direction: column;
+        align-items: center;
+        padding-left: 0;
+    }
+
+    .ky-text {
+        margin-left: 0;
+        margin-top: 20px;
+        text-align: center;
+        padding: 0 15px;
+    }
+
+    .line {
+        margin-left: 15%;
+        width: 70%;
+    }
+
+    /* Блок с текстом и фото (под линией) */
+    .cont-1 {
+        flex-direction: column; /* Ставим текст и фото в колонку */
+        align-items: center;
+    }
+    .txt-1 {
+        width: 90%; /* Текст на всю ширину */
+        text-align: center; /* Центрируем текст */
+        margin-bottom: 20px;
+    }
+    .img-1 {
+        padding: 0; /* Убираем отступы */
+    }
+
+    /* Фотоальбом */
+    .photo {
+        height: auto; /* Убираем фиксированную высоту */
+        padding-bottom: 30px;
+    }
+    .line1 {
+        display: flex;
+        flex-wrap: wrap; /* Перенос фоток, если не влезают */
+        justify-content: center; /* Центрируем фотки */
+        margin-bottom: 30px;
+    }
+    .photic {
+        margin: 10px; /* Отступы между фотками */
+        width: 200px; /* Уменьшаем фото */
+        height: 200px;
+    }
+}
+
+/* ========== АДАПТАЦИЯ ПОД ТЕЛЕФОНЫ (ДО 768px) ========== */
+@media (max-width: 768px) {
+    /* Шапка */
+    .header-text {
+        width: 100%;
+        text-align: center;
+        float: none;
+        border-left: none;
+        background-image: linear-gradient(to right, rgba(255, 131, 249, 0.5), rgba(255, 131, 249, 0.2));
+        font-size: 20px;
+    }
+
+    /* Навигация */
+    .nav-cont {
+        flex-direction: column;
+    }
+    .nav {
+        width: 100%;
+        margin-left: 0;
+        padding: 0 10px;
+        box-sizing: border-box;
+    }
+    .nav-head {
+        font-size: 40px;
+        line-height: 1.2;
+    }
+    .navigation {
+        height: auto; /* Убираем фиксированную высоту */
+        padding-bottom: 20px;
+    }
+    .nav-cvetok {
+        text-align: center;
+        margin-top: 20px;
+    }
+    .cvetok {
+        max-width: 90%;
+        height: auto;
+    }
+
+    /* Блок с 14 февраля */
+    .feb {
+        height: auto;
+        min-height: 100vh;
+        padding-bottom: 30px;
+    }
+    .container {
+        width: 95%;
+        margin: 0 auto;
+    }
+    .feb-title {
+        font-size: 28px;
+        padding-top: 20px;
+    }
+    .feb-text {
+        font-size: 16px;
+        padding-right: 10px;
+    }
+
+    /* Блок "О нас" (Немного о нас) */
+    .ab {
+        height: auto;
+        padding-bottom: 30px;
+    }
+    .cont {
+        flex-direction: column;
+    }
+    .ky {
+        width: 100%;
+    }
+    .onas {
+        font-size: 40px;
+    }
+    .image {
+        width: 200px;
+        height: 200px;
+    }
+    
+    /* Второй блок "О нас" (текст с датами) */
+    .cont-1 {
+        flex-direction: column;
+        margin: 15px 10px; /* Уменьшаем отступы по бокам */
+    }
+    .txt-1 {
+        width: 100%;
+        font-size: 18px; /* Чуть уменьшаем шрифт */
+        text-align: left; /* Возвращаем выравнивание влево для удобства чтения */
+    }
+    .img-1 {
+        padding: 10px 0;
+        text-align: center;
+    }
+    .imh {
+        width: 200px; /* Уменьшаем фото */
+        height: 250px;
+    }
+
+    /* Фотоальбом */
+    .photo-title {
+        font-size: 35px;
+    }
+    .photic {
+        width: 150px; /* Сильно уменьшаем фото для телефона */
+        height: 150px;
+        margin: 5px; /* Уменьшаем отступы */
+    }
+
+    /* Финальный блок с признанием */
+    .ilv {
+        margin: 20px 15px;
+    }
+    .ilv-txt {
+        font-size: 22px; /* Уменьшаем текст */
+        text-align: center;
+    }
+
+    .line {
+        margin-left: 10%;
+        width: 80%;
+    }
+}
+
+/* ========== ДЛЯ СОВСЕМ МАЛЕНЬКИХ ТЕЛЕФОНОВ (ДО 480px) ========== */
+@media (max-width: 480px) {
+    .feb-title {
+        font-size: 24px;
+    }
+    .feb-text {
+        font-size: 15px;
+    }
+    .image {
+        width: 150px;
+        height: 150px;
+    }
+    .name {
+        font-size: 35px;
+    }
+    .nav-head {
+        font-size: 30px;
+    }
+    .ss {
+        font-size: 18px;
+    }
+    .onas {
+        font-size: 35px;
+    }
+    .txt-1 {
+        font-size: 16px;
+    }
+    .photo-title {
+        font-size: 30px;
+    }
+    .photic {
+        width: 120px; /* Еще меньше фото */
+        height: 120px;
+    }
+    .ilv-txt {
+        font-size: 20px;
+    }
+}
